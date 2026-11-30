@@ -1,4 +1,4 @@
-FROM php:8.4-fpm
+FROM php:8.6-fpm
 
 # Set environment variables
 ENV DEBIAN_FRONTEND noninteractive
